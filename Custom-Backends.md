@@ -3,5 +3,5 @@ Place holder for custom backends documentation entry point
 The current script I use personally can be installed by copying this address and pasting it into the url box in the About/Custom Backends page.
 
 ```
-https://github.com/ebenbruyns/junk-scripts/releases/download/Beta-0.1.4/Junk-Scripts.0.1.4.zip
+https://github.com/ebenbruyns/junk-scripts/releases/download/Beta-0.1.5/Junk-Scripts-0.1.5.zip
 ```
