@@ -2,5 +2,5 @@
 The current script I use personally can be installed by copying this address and pasting it into the url box in the About/Custom Backends page.
 
 ```
-https://github.com/ebenbruyns/junk-scripts/releases/download/latest/Junk-Scripts.zip
+https://github.com/ebenbruyns/junk-scripts/releases/download/Test-0.4/Junk-Scripts.zip
 ```
