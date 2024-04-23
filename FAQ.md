@@ -5,8 +5,10 @@ For instance, if you need assistance with running a specific game in Epic, head 
 
 
 
+
 ## Do I have to pay to use Junk-Store?
 No, Junk-Store is completely free to download and use. While there are benefits for paid supporters, the basic functionality is available to all users at no cost.
+
 
 
 
@@ -14,6 +16,7 @@ No, Junk-Store is completely free to download and use. While there are benefits 
 The launch options for Epic games are quite sensitive, and we've invested over 100 hours in researching and reverse engineering to reach this point. If CheatDeck is manipulating launch options, we cannot predict the potential consequences, so attempting to implement this feature may lead to unintended issues. Due to the complexity involved, we're hesitant to pursue this feature further.
 
 However, if you're determined to make it work, the extension scripts are open and designed to be more accessible than plugin code. Feel free to experiment and try to implement it yourself. If you submit a suitable pull request, we'll be happy to merge it for general use.
+
 
 
 
@@ -26,10 +29,12 @@ If this is something you desire, you can manually configure it from the CLI for 
 
 
 
+
 ## Do games that require third party launchers work?
 While support for this feature exists in Legendary, I have not implemented it yet as I don't have any games that require third-party launchers in my personal library to test against. Since this feature is not high on my personal priority list, I have not made any progress towards enabling games that require third-party launchers.
 
 If this is something you desire, you can manually configure it from the CLI for this game, or customize the Epic extensions script to add this feature. Alternatively, if you would like us to prioritize features like this, please refer to FAQ's on feature requests below.
+
 
 
 
