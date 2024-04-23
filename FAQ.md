@@ -35,7 +35,10 @@ While support for this feature exists in Legendary, I have not implemented it ye
 
 If this is something you desire, you can manually configure it from the CLI for this game, or customize the Epic extensions script to add this feature. Alternatively, if you would like us to prioritize features like this, please refer to FAQ's on feature requests below.
 
+## How do I use thirdparty launchers with Epic?
+If you are having issues intalling thirdparty launchers with Epic please check out the ReadMe section on the Legendary github.
 
+[Legendary ReadMe](https://github.com/derrod/legendary/blob/master/README.md)
 
 
 ## How do I submit bug report?
