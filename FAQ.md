@@ -14,13 +14,7 @@ Epic Games' decision stems from their refusal to enable anti-cheat functionality
 
 Please refrain from requesting assistance with Fortnite compatibility on SteamOS, as these requests will not be addressed and may result in suspension or banning.
 
-For more information please read:
-https://www.theverge.com/2022/2/8/22923163/fortnite-steam-deck-update-epic-tim-sweeney
-
-## Does cheat deck work with Junk-Store?
-The launch options for Epic games are quite sensitive, and we've invested over 100 hours in researching and reverse engineering to reach this point. If CheatDeck is manipulating launch options, we cannot predict the potential consequences, so attempting to implement this feature may lead to unintended issues. Due to the complexity involved, we're hesitant to pursue this feature further.
-
-However, if you're determined to make it work, the extension scripts are open and designed to be more accessible than plugin code. Feel free to experiment and try to implement it yourself. If you submit a suitable pull request, we'll be happy to merge it for general use.
+For more information please read this article [Fortnite on SteamOS](https://www.theverge.com/2022/2/8/22923163/fortnite-steam-deck-update-epic-tim-sweeney):
 
 ## How do I get Kingdom Hearts to work?
 
@@ -30,9 +24,12 @@ This is not something that has been tested or investigated as I don't own a copy
 
 It's important to understand that this incompatibility is not due to any issue with our plugin. Kingdom Hearts, in particular, faces challenges beyond our control, as many gamers have encountered difficulties running it on Linux.
 
-If this is something you are desperate to resolve, please refer to this link for potential solutions:
+If this is something you are desperate to resolve, please refer to this [link](https://github.com/derrod/legendary/blob/master/README.md) for potential solutions:
 
-https://github.com/KHOmega/KH-PC-and-Linux-Setup/blob/main/refined-linux-setup.md
+## Does cheat deck work with Junk-Store?
+The launch options for Epic games are quite sensitive, and we've invested over 100 hours in researching and reverse engineering to reach this point. If CheatDeck is manipulating launch options, we cannot predict the potential consequences, so attempting to implement this feature may lead to unintended issues. Due to the complexity involved, we're hesitant to pursue this feature further.
+
+However, if you're determined to make it work, the extension scripts are open and designed to be more accessible than plugin code. Feel free to experiment and try to implement it yourself. If you submit a suitable pull request, we'll be happy to merge it for general use.
 
 ## Does cloud saves work?
 **Not all games in Epic have cloud save support.**
