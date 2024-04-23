@@ -12,9 +12,9 @@ Unfortunately, Epic Games does not support Fortnite on Linux. This means our plu
 
 Epic Games' decision stems from their refusal to enable anti-cheat functionality for Linux operating systems.
 
-Please refrain from requesting assistance with Fortnite compatibility on SteamOS, as these requests will not be addressed and may result in suspension or banning.
+Please refrain from requesting assistance with Fortnite compatibility on SteamOS, as these requests will not be addressed.
 
-For more information please read this article [Fortnite on SteamOS](https://www.theverge.com/2022/2/8/22923163/fortnite-steam-deck-update-epic-tim-sweeney):
+For more information please read this article [Fortnite on SteamOS](https://www.theverge.com/2022/2/8/22923163/fortnite-steam-deck-update-epic-tim-sweeney).
 
 ## How do I get Kingdom Hearts to work?
 
