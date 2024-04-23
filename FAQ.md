@@ -21,7 +21,7 @@ However, if you're determined to make it work, the extension scripts are open an
 
 
 ## Does cloud saves work?
-==Not all games in Epic have cloud save support.==
+**Not all games in Epic have cloud save support.**
 
 While support for this feature exists in Legendary, I have not implemented it yet. Since this feature is not high on my personal priority list, I have not made any progress towards enabling games that require third-party launchers.
 
