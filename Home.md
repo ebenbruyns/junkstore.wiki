@@ -6,4 +6,4 @@ Welcome to the junkstore wiki!
 ## Why should I use _Junk-Store_?
 
 
-## 
+## Integrations
