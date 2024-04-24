@@ -1,3 +1,5 @@
+# Epic Games
+
 ## How do I update the Legendary flatpak?
 
 You need to click on install dependencies again in About>Dependencies
