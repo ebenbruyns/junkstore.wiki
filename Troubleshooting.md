@@ -4,14 +4,10 @@
 
 You need to click on install dependencies again in About>Dependencies
 #
-
 ## Experiencing login issues? Here's what to do:
 
 Occasionally, Legendary encounters problems logging in, especially with alternative login methods like Xbox. To resolve this, switch to desktop mode, open Steam in Big Picture mode, and attempt to log in. Once logged in, remember to switch back to game mode.
-
-
-
-
+#
 ## When I try to login it says: *Unable to complete login* what do I do?
 ![epic login error](https://github.com/ebenbruyns/junkstore/assets/167272578/77a55ed1-456f-4186-b0e5-5fb4f6b40ede)
 
@@ -24,8 +20,7 @@ flatpak run com.github.derrod.legendary auth --disable-webview
 ```
 
 It should open the web browser and you should be able to login. You will get a code that you will need to copy and paste back into konsole and push enter.
-
-
+#
 ## My game works on *Heroic* or *Lutris* but not on Junk-Store. 
 
 Games can be made to work on Junk-Store if they currently work in Heroic or Lutris. It is just a matter of finding the right tweaks to get them working. If a game you are wanting to play isn't working in Junk-Store try the latest version of ProtonGE. 
