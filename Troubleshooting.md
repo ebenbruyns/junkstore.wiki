@@ -28,4 +28,8 @@ flatpak run com.github.derrod.legendary auth --disable-webview
 It should open the web browser and you should be able to login. You will get a code that you will need to copy and paste back into konsole and push enter.
 
 
+## My game works on *Heroic* or *Lutris* but not on Junk-Store. 
 
+Games can be made to work on Junk-Store if they currently work in Heroic or Lutris. It is just a matter of finding the right tweaks to get them working. If a game you are wanting to play isn't working in Junk-Store try the latest version of ProtonGE. 
+
+If that doesn't solve the issue, join the discord server and someone will help you there; just be patient as we are not always available.
