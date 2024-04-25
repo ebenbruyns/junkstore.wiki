@@ -3,9 +3,7 @@
 ## How do I update the Legendary flatpak?
 
 You need to click on install dependencies again in About>Dependencies
-
-
-
+#
 
 ## Experiencing login issues? Here's what to do:
 
