@@ -38,6 +38,9 @@ While support for this feature exists in Legendary, I have not implemented it ye
 
 If this is something you desire, you can manually configure it from the CLI for each game, or customize the Epic extensions script to add this feature. Alternatively, if you would like us to prioritize features like this, please refer to FAQ's on feature requests below.
 
+How do I move games to my SD card?
+Moving games to an SD card is not currently supported. Implementing this feature is a significant task that requires careful consideration to meet user expectations. It has been added as a feature request and is in the development queue.
+
 ## Do games that require third party launchers work?
 While support for this feature exists in Legendary, I have not implemented it yet as I don't have any games that require third-party launchers in my personal library to test against. Since this feature is not high on my personal priority list, I have not made any progress towards enabling games that require third-party launchers.
 
