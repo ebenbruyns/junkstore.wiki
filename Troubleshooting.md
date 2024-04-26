@@ -27,6 +27,6 @@ If that doesn't solve the issue, join the discord server and someone will help y
 ## If you don't have ProtonGE and don't know how to install it:
 We suggest you install the *Wine Cellar* from the decky store.
 #
-##Have you changed your password?
+## Have you changed your password?
 If you have changed your password you and are having issues, you will need to reboot your Steam Deck.
 #
