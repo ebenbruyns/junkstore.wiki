@@ -33,7 +33,7 @@ Simply head over to the Decky store and find Junk-Store and click install. Also 
 
 - Checkout our wiki [Troubleshooting](https://github.com/ebenbruyns/junkstore/wiki/Troubleshooting)
 
-## Help me, I'm stuck please!
+## Help me, I'm stuck, please!
 
 - The best place to get help is in our discord server. If we are not there we have many enthusiastic helpful community members there who will be willing to help you.
 
