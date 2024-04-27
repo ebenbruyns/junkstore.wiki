@@ -8,7 +8,7 @@ Occasionally, Legendary encounters problems logging in, especially with alternat
 #
 ## When I try to login it says: *Unable to complete login* what do I do?
 
-![Login Error](https://github.com/ebenbruyns/junkstore/assets/167272578/274ee04b-ab8d-4bcd-9a2c-e2dcc1c91173)
+![Epic error ](https://github.com/ebenbruyns/junkstore/assets/167272578/95cace47-9182-456e-a682-45465440184a)
 
 This is a Legendary issue that I have not been able to nail down yet, but here is a work around for the meantime.
 
