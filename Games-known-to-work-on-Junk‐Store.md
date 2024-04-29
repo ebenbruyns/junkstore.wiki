@@ -21,6 +21,7 @@
 |Fallout: A Post Nuclear Role Playing Game|
 |Fallout: New Vegas*|
 |Ghostrunner|
+|Ghostwire: Tokyo|
 |Guacamelee! Super Turbo championship Edition|
 |Guacamelee 2|
 |Loop Hero|
