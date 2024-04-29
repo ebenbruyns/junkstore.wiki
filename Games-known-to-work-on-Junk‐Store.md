@@ -20,6 +20,7 @@
 |Fallout 3|
 |Fallout: A Post Nuclear Role Playing Game|
 |Fallout: New Vegas*|
+|Ghostrunner|
 |Guacamelee! Super Turbo championship Edition|
 |Guacamelee 2|
 |Loop Hero|
@@ -37,16 +38,11 @@
 |Vampyr|
 
 
+<!-- Please copy the below text, replace everything inside the || with the name of the game that you have tested and works. Past in alphabetical order, or at the bottom of the above list. 
 
 |*Replace with Game Name*|
-|*Replace with Game Name*|
-|*Replace with Game Name*|
-|*Replace with Game Name*|
-|*Replace with Game Name*|
-|*Replace with Game Name*|
-|*Replace with Game Name*|
-|*Replace with Game Name*|
-|*Replace with Game Name*|
+-->
+
 
 > [!NOTE]
 
