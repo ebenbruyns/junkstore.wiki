@@ -10,6 +10,7 @@
 |Cat Quest|
 |Control|
 |Cyberpunk 2077|
+|Darkest Dungeon<sup>R</sup>|
 |Death Stranding|
 |Demon's Tilt|
 |Doki Doki Literature Club Plus!|
@@ -36,7 +37,7 @@
 |Vampyr|
 
 
-|*Replace with Game Name*|
+
 |*Replace with Game Name*|
 |*Replace with Game Name*|
 |*Replace with Game Name*|
@@ -47,7 +48,7 @@
 |*Replace with Game Name*|
 |*Replace with Game Name*|
 
-> [!Note]
+> [!NOTE]
 
-> * These games require additional tweaking to get working.
-> ** These games may have stability issues.
+> *These games require additional tweaking to get working.
+> **These games may have stability issues.
