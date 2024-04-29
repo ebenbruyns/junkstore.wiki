@@ -46,3 +46,8 @@
 |*Replace with Game Name*|
 |*Replace with Game Name*|
 
+## Footnotes:
+## Footnotes
+
+*These games require additional tweaking to get working.
+**These games may have stability issues.
