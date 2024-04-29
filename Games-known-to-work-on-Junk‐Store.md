@@ -32,9 +32,10 @@
 |The Escapists|
 |The Outerworlds: Spacer's Choice Edition**|
 |Tomb Raider GAME OF THE YEAR EDITION|
+|Wolfenstein: The New Order|
 |Vampyr|
 
-|*Replace with Game Name*|
+
 |*Replace with Game Name*|
 |*Replace with Game Name*|
 |*Replace with Game Name*|
@@ -46,8 +47,7 @@
 |*Replace with Game Name*|
 |*Replace with Game Name*|
 
-## Footnotes:
-## Footnotes
+> [!Note]
 
-* These games require additional tweaking to get working.
-** These games may have stability issues.
+> * These games require additional tweaking to get working.
+> ** These games may have stability issues.
