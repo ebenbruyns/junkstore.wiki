@@ -31,10 +31,10 @@ We suggest you install the *Wine Cellar* from the decky store.
 ## Have you changed your password?
 If you have changed your password you and are having issues, you will need to reboot your Steam Deck.
 #
-###Games in Epic won't download?
+## Games in Epic won't download?
 If you are getting this error:
-#
+
 **[cli] CRITICAL: installation cannot proceed, exiting.**
-#
+
 Then it means you are out of disk space. This error message will be updated soon to reflect what the actual problem is; it was discovered after the code freeze for v1.0 roll-out.
 #
