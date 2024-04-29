@@ -46,5 +46,5 @@
 
 > [!NOTE]
 
-\*These games require additional tweaking to get working.
+\*These games require additional tweaking to get working. <br>
 \**These games may have stability issues.
