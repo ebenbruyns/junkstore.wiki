@@ -49,3 +49,6 @@ If you are having this issue try these things as one of them will hopefully be t
 * try changing the Proton version; ProtonGE is always a good option
 
 If these don't fix the issue jump in the #🎮│epic-support channel in the discord server to troubleshoot further.
+#
+## I can't install to my SD card, what do I do?
+If you installed Junk-Store from the testing store originally, you will need to install the dependencies from the 'About Menu' in Junk-Store again. There was a permissions issue in the Legendary flatpak.
