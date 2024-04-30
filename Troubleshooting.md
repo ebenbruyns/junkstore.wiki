@@ -38,10 +38,10 @@ If you are getting this error:
 
 Then it means you are out of disk space. This error message will be updated soon to reflect what the actual problem is; it was discovered after the code freeze for v1.0 roll-out.
 #
-### Do I have to keep Junk-Store open while downloading games from Epic?
+## Do I have to keep Junk-Store open while downloading games from Epic?
 Yes, you need to keep it open as there is no download queue built in. if you go out it, it will behave unexpectedly.
 #
-### I am able to launch games from Epic, but the controllers don't work.
+## I am able to launch games from Epic, but the controllers don't work.
 If you are having this issue try these things as one of them will hopefully be the fix you were needing:
 * try restarting the deck and see if that works as this is an odd issue and shouldn't be affecting controller support settings.
 * another thing to check is Steam Input as maybe some settings are messing with things.
