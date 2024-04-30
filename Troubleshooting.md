@@ -40,3 +40,12 @@ Then it means you are out of disk space. This error message will be updated soon
 #
 ### Do I have to keep Junk-Store open while downloading games from Epic?
 Yes, you need to keep it open as there is no download queue built in. if you go out it, it will behave unexpectedly.
+#
+### ### I am able to launch games from Epic, but the controllers don't work.
+If you are having this issue try these things as one of them will hopefully be the fix you were needing:
+* try restarting the deck and see if that works as this is an odd issue and shouldn't be affecting controller support settings.
+* another thing to check is Steam Input as maybe some settings are messing with things.
+* try after you've done the above is to open the quick access menu and close it. because the controls don't always seem to be activated properly. and for some reason this seems to jog it.
+* try changing the Proton version; ProtonGE is always a good option
+
+If these don't fix the issue jump in the #🎮│epic-support channel in the discord server to troubleshoot further.
