@@ -25,6 +25,7 @@
 |Ghostwire: Tokyo|
 |Guacamelee! Super Turbo championship Edition|
 |Guacamelee 2|
+|Hell is other demons|
 |Loop Hero|
 |Marvel's Guardians of the Galaxy|
 |Prey|
