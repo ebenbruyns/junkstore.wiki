@@ -31,8 +31,10 @@
 |Guacamelee 2|
 |Hell is other demons|
 |Journey to the Savage Planet|
+|LOVE|
 |Loop Hero|
 |Marvel's Guardians of the Galaxy|
+|Minit|
 |Prey|
 |Prison Architect|
 |Rise of the Tomb Raider : 20 Year Celebration|
@@ -40,6 +42,7 @@
 |Sail Forth|
 |Shadow of the Tomb Raider: Definitive Edition|
 |The Escapists|
+|The Messenger|
 |The Outerworlds: Spacer's Choice Edition**|
 |Tomb Raider GAME OF THE YEAR EDITION|
 |Wolfenstein: The New Order|
