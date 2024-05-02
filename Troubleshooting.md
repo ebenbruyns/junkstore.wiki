@@ -97,3 +97,9 @@ Then you are out of disk space and need to clear some up, or save it to a differ
 #
 ## When I launch a game I get sent to a steam page it starts trying to download something, it never gets passed 0%. Any ideas?
 This is a confirmed as a Steam problem, maybe related to the new Proton 9 runtime.  Go to the properties for that game and change to any other Proton version and it should work.
+#
+## When I launch a game I get sent to a steam page it starts trying to download something, it never gets passed 0%. Any ideas?
+This is a confirmed as a Steam problem, maybe related to the new Proton 9 runtime.  Go to the properties for that game and change to any other Proton version and it should work.
+#
+## Can't find games in non-Steam tab.
+Check your settings and make sure the game short-cut is not hidden. After doing this you may need to reboot for it to take effect.
