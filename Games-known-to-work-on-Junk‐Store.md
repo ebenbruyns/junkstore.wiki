@@ -11,6 +11,7 @@
 |Call of the Wild: The Angler<sup>TM</sup>|
 |Cat Quest|
 |Cave Story|
+|Celest*|
 |Control|
 |Cyberpunk 2077|
 |Darkest Dungeon<sup>R</sup>|
