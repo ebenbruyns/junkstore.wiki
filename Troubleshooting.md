@@ -68,3 +68,7 @@ You can try the following to get past this step:
 ```bash
 flatpak run com.github.derrod.legendary auth --disable-webview
 ```
+#
+## Why does nothing seem to be happening when I try to install dependencies?
+Firstly, please be patient! Other users who have reported the same issue have come back to say it works after taking a break and trying again later. 
+This is not a plugin issue, it's something beyond our control. We are speculating that it could be an automatic ddos protection measure that's kicking in because of sudden surge in traffic - or people repeatedly retrying too quickly.
