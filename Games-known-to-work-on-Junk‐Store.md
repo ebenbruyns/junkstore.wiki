@@ -2,6 +2,7 @@
 |---------------|
 |20 Minutes Till Dawn|
 |911 Operator|
+|Amnesia|
 |Among Us|
 |Astro Duel|
 |The Big Con|
@@ -9,6 +10,7 @@
 |Borderlands 3|
 |Call of the Wild: The Angler<sup>TM</sup>|
 |Cat Quest|
+|Cave Story|
 |Control|
 |Cyberpunk 2077|
 |Darkest Dungeon<sup>R</sup>|
@@ -26,6 +28,7 @@
 |Guacamelee! Super Turbo championship Edition|
 |Guacamelee 2|
 |Hell is other demons|
+|Journey to the Savage Planet|
 |Loop Hero|
 |Marvel's Guardians of the Galaxy|
 |Prey|
