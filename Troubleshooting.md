@@ -54,9 +54,17 @@ If these don't fix the issue jump in the #🎮│epic-support channel in the dis
 If you installed Junk-Store from the testing store originally, you will need to install the dependencies from the 'About Menu' in Junk-Store again. There was a permissions issue in the Legendary flatpak.
 #
 ## I can't move my mouse down to verify captcha on Epic Login, what can I do?
-While in game mode you can edit the resolution to allow your curser to move farther down while logging in.
+You can try the following to get past this step:
+* If you have a keyboard attached to your Deck you can use the tab key to get to the Verify button as well
+* While in game mode you can edit the resolution to allow your curser to move farther down while logging in.
 
 Epic Games Login
 Properties
 Shortcut
 Game Resolution: 3840x2160
+
+* You can also try this - paste this command in konsole:
+
+```bash
+flatpak run com.github.derrod.legendary auth --disable-webview
+```
