@@ -95,3 +95,5 @@ If you are getting this error:
 ***CRITICAL: installation cannot proceed, exiting***
 Then you are out of disk space and need to clear some up, or save it to a different location.
 #
+## When I launch a game I get sent to a steam page it starts trying to download something, it never gets passed 0%. Any ideas?
+This is a confirmed as a Steam problem, maybe related to the new Proton 9 runtime.  Go to the properties for that game and change to any other Proton version and it should work.
