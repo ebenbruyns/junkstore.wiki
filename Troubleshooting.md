@@ -72,3 +72,26 @@ flatpak run com.github.derrod.legendary auth --disable-webview
 ## Why does nothing seem to be happening when I try to install dependencies?
 Firstly, please be patient! Other users who have reported the same issue have come back to say it works after taking a break and trying again later. 
 This is not a plugin issue, it's something beyond our control. We are speculating that it could be an automatic ddos protection measure that's kicking in because of sudden surge in traffic - or people repeatedly retrying too quickly.
+#
+## How can I change the langauge for games to something other than English?
+At the moment there is no built in support for languages in Junk Store, however, Legendary does support this on the cli. If you comfortable on the cli you should be able to do this.
+#
+## Shortcuts aren't appearing?
+Firstly, try rebooting as this may solve the issue. If not post in the 'plugin-support' forum in discord.
+#
+## The controller doesn't work for my game?
+Firstly, if you haven't already download ProtonGE and try that.
+If that doesn't solve it then you will have to do some research to see if others have found a solution. Unfortunately, if we don't have a game in our library we cannot test to work out tweaks. We don't have the resources nor finances to purchase and test all games for you.
+#
+## There is a mismatch in my game library between Junk Store and EGS.
+You could try and run this in the konsole:
+``` bash
+flatpak run com.github.derrod.legendary list --force-refresh
+```
+If this doesn't list the games then it the missing games require a third party, which means they are not supported in Junk Store yet.
+#
+## My game wont' download, I'm getting a CRITICAL error...
+If you are getting this error: 
+***CRITICAL: installation cannot proceed, exiting***
+Then you are out of disk space and need to clear some up, or save it to a different location.
+#
