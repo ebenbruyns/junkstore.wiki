@@ -58,10 +58,10 @@ You can try the following to get past this step:
 * If you have a keyboard attached to your Deck you can use the tab key to get to the Verify button as well
 * While in game mode you can edit the resolution to allow your curser to move farther down while logging in.
 
-Epic Games Login
-Properties
-Shortcut
-Game Resolution: 3840x2160
+ * Epic Games Login
+ * Properties
+ * Shortcut
+ * Game Resolution: 3840x2160
 
 * You can also try this - paste this command in konsole:
 
