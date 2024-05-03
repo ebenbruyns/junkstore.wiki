@@ -2,11 +2,15 @@
 |---------------|
 |20 Minutes Till Dawn|
 |911 Operator|
+|Absolute Drift|
+|Alba - A Wildlife Adventure|
 |Amnesia|
 |Among Us|
 |Astro Duel|
+|The Alto Collection|
+|Atlas Fallen|
 |The Big Con|
-|BioShock Infinete|
+|BioShock Infinite|
 |Bloons TD 6|
 |Borderlands 3|
 |Call of the Wild: The Angler<sup>TM</sup>|
@@ -30,6 +34,7 @@
 |Guacamelee! Super Turbo championship Edition|
 |Guacamelee 2|
 |Hell is other demons|
+|Islets|
 |Journey to the Savage Planet|
 |LOVE|
 |Loop Hero|
@@ -40,6 +45,7 @@
 |Rise of the Tomb Raider : 20 Year Celebration|
 |Rogue Legacy|
 |Sail Forth|
+|Salt and Sanctuary|
 |Shadow of the Tomb Raider: Definitive Edition|
 |The Escapists|
 |The Messenger|
