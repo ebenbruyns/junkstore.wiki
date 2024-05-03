@@ -18,6 +18,7 @@
 |Cave Story|
 |Celest*|
 |Control|
+|Cursed to Golf|
 |Cyberpunk 2077|
 |Darkest Dungeon<sup>R</sup>|
 |Death Stranding|
