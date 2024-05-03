@@ -48,6 +48,7 @@
 |Sail Forth|
 |Salt and Sanctuary|
 |Shadow of the Tomb Raider: Definitive Edition|
+|Sonic Mania*|
 |The Escapists|
 |The Messenger|
 |The Outerworlds: Spacer's Choice Edition**|
