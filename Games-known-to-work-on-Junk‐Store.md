@@ -50,6 +50,7 @@
 |Salt and Sanctuary|
 |Shadow of the Tomb Raider: Definitive Edition|
 |Sonic Mania*|
+|Super Meat Boy Forever|
 |The Escapists|
 |The Messenger|
 |The Outerworlds: Spacer's Choice Edition**|
