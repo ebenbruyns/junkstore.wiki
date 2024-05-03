@@ -42,6 +42,7 @@
 |Minit|
 |Prey|
 |Prison Architect|
+|Pumpkin Jack*|
 |Rise of the Tomb Raider : 20 Year Celebration|
 |Rogue Legacy|
 |Sail Forth|
