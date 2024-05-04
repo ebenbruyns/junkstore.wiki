@@ -50,6 +50,7 @@
 |Prison Architect|
 |Pumpkin Jack*|
 |Rise of the Tomb Raider : 20 Year Celebration|
+|Rocket League|
 |Rogue Legacy|
 |Sail Forth|
 |Salt and Sanctuary|
