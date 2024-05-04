@@ -51,6 +51,9 @@ If you are having issues intalling thirdparty launchers with Epic please check o
 
 [Legendary ReadMe](https://github.com/derrod/legendary/blob/master/README.md)
 
+## Does Junk Store automatically install DLC content too?
+Yes, at the moment will automatically install DLC content by default.
+
 ## How do I submit bug report?
 
 We appreciate your help in identifying and resolving issues! Please submit any bugs you encounter through our GitHub page. This ensures that they are properly tracked and managed.
