@@ -103,3 +103,9 @@ This is a confirmed as a Steam problem, maybe related to the new Proton 9 runtim
 #
 ## Can't find games in non-Steam tab.
 Check your settings and make sure the game short-cut is not hidden. After doing this you may need to reboot for it to take effect.
+#
+## Is there a way I can change the fps?
+Try this:
+ * Go to Junk Store via decky plugin, then go to your game of choice. 
+ * Click the gear button and select Proton config. 
+ * Go right to bottom and try changing the frame rate there.
