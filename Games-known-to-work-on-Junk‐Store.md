@@ -11,6 +11,7 @@
 |Atlas Fallen|
 |The Big Con|
 |BioShock Infinite|
+|BioShock Remastered|
 |Bloons TD 6|
 |Borderlands 3|
 |Call of the Wild: The Angler<sup>TM</sup>|
@@ -21,6 +22,7 @@
 |Cursed to Golf|
 |Cyberpunk 2077|
 |Darkest Dungeon<sup>R</sup>|
+|Death Loop*|
 |Death Stranding|
 |Demon's Tilt|
 |Doki Doki Literature Club Plus!|
@@ -30,6 +32,7 @@
 |Fallout 3|
 |Fallout: A Post Nuclear Role Playing Game|
 |Fallout: New Vegas*|
+|Final Fantasy VII Remake Intergrade|
 |Ghostbusters: Spirits Unleashed|
 |Ghostrunner|
 |Ghostwire: Tokyo|
@@ -41,6 +44,7 @@
 |LOVE|
 |Loop Hero|
 |Marvel's Guardians of the Galaxy|
+|Metro 2033 Redux|
 |Minit|
 |Prey|
 |Prison Architect|
