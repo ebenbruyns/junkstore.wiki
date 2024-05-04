@@ -2,10 +2,10 @@
 
 ## How do I update the Legendary flatpak?
 You need to click on install dependencies again in About>Dependencies
-#
+
 ## Experiencing login issues? Here's what to do:
 Occasionally, Legendary encounters problems logging in, especially with alternative login methods like Xbox. To resolve this, switch to desktop mode, open Steam in Big Picture mode, and attempt to log in. Once logged in, remember to switch back to game mode.
-#
+
 ## When I try to login it says: *Unable to complete login* what do I do?
 
 ![Epic error ](https://github.com/ebenbruyns/junkstore/assets/167272578/95cace47-9182-456e-a682-45465440184a)
