@@ -17,7 +17,7 @@
 |Call of the Wild: The Angler<sup>TM</sup>|
 |Cat Quest|
 |Cave Story|
-|Celest*|
+|Celeste*|
 |Control|
 |Cursed to Golf|
 |Cyberpunk 2077|
