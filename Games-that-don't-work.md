@@ -1,7 +1,6 @@
 |EPIC GAMES |
 |---------------|
 |Fortnite - won't work until Epic allows it to work. Please stop asking us about it!|
-|Death Loop|
 |Destiny 2 - go ask Bungi why it doesn't work!|
 |Kingdom Hearts - don't have a copy to be able to look into this further!|
 |Saints Row 2022|
