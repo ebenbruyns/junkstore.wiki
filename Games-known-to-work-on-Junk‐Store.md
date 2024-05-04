@@ -30,6 +30,7 @@
 |Fallout 3|
 |Fallout: A Post Nuclear Role Playing Game|
 |Fallout: New Vegas*|
+|Ghostbusters: Spirits Unleashed|
 |Ghostrunner|
 |Ghostwire: Tokyo|
 |Guacamelee! Super Turbo championship Edition|
