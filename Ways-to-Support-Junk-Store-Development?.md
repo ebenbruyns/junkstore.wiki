@@ -6,7 +6,7 @@ There are many ways you can support Junk-Store:
 
 <details>
 
-<summary>### Non-finanacial support:</summary>
+<summary>**Non-finanacial support:**</summary>
 * Simply spread the word; let others know about Junk Store and its potential!
 * Join us on [reddit](https://www.reddit.com/r/JunkStore/) and help build an awsome and helpful community there!
 * Join us on [Discord](https://discord.gg/XMq4pCV4): Share tips, get real-time support, and participate in lively discussions about the latest updates and features!
