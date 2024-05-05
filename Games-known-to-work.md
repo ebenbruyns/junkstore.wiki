@@ -79,3 +79,13 @@
 ## Fall Guys help:
 Watch the following video to get Fall Guys running.
 [Steam Deck Gaming](https://www.youtube.com/watch?v=u9Z66HMD31Y&ab_channel=SteamDeckGaming)
+
+### Death Loop help: ***(This fix was found by a Junk Store user and taken from discord.)***
+It's extremely slow to load up.
+* Once started, close the VoidEngine error message by pressing steam button
+* Go to VoidEngine
+* Press X to close
+* Log in to Bethesda
+* Change visual settings to windowed
+* Change resolution
+* Done
