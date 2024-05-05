@@ -6,17 +6,17 @@ There are many ways you can support Junk-Store:
 
 <details>
 
-<summary>**Non-finanacial support:**</summary>
-* Simply spread the word; let others know about Junk Store and its potential!
-* Join us on [reddit](https://www.reddit.com/r/JunkStore/) and help build an awsome and helpful community there!
-* Join us on [Discord](https://discord.gg/XMq4pCV4): Share tips, get real-time support, and participate in lively discussions about the latest updates and features!
+<summary>Non-finanacial support:</summary>
+ * Simply spread the word; let others know about Junk Store and its potential!
+ * Join us on [reddit](https://www.reddit.com/r/JunkStore/) and help build an awsome and helpful community there!
+ * Join us on [Discord](https://discord.gg/XMq4pCV4): Share tips, get real-time support, and participate in lively discussions about the latest updates and features!
 
 <details>
 
-### Financial support:
-* Become a [Patreon](https://www.patreon.com/junkstore/membership): Join our Patreon community and unlock exclusive perks while helping us shape the future of Junk-Store!
-* Buying us a [Ko-fi](https://ko-fi.com/junkstore): Support us on Ko-fi and help fuel our journey to enhance Junk-Store!
-* Sponsoring us on [GitHub]()
+<summary>Financial support:</summary>
+ * Become a [Patreon](https://www.patreon.com/junkstore/membership): Join our Patreon community and unlock exclusive perks while helping us shape the future of Junk-Store!
+ * Buying us a [Ko-fi](https://ko-fi.com/junkstore): Support us on Ko-fi and help fuel our journey to enhance Junk-Store!
+ * Sponsoring us on [GitHub]()
 
 ### Become a tester:
 Join our testing team and play a crucial role in refining Junk Store! As a tester, you'll get early access to new features and updates, allowing you to provide valuable feedback and help identify any issues before they reach the wider community. Your contribution directly impacts the quality and stability of Junk Store, making gaming experiences smoother for everyone.
