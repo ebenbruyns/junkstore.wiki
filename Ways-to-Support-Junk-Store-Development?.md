@@ -14,7 +14,8 @@ There are many ways you can support Junk-Store:
 <details>
 
 <summary>Financial support:</summary>
- * Become a [Patreon](https://www.patreon.com/junkstore/membership): Join our Patreon community and unlock exclusive perks while helping us shape the future of Junk-Store!
+ * Become a [Patreon](https://www.patreon.com/junkstore/membership)
+: Join our Patreon community and unlock exclusive perks while helping us shape the future of Junk-Store!
  * Buying us a [Ko-fi](https://ko-fi.com/junkstore): Support us on Ko-fi and help fuel our journey to enhance Junk-Store!
  * Sponsoring us on [GitHub]()
 
