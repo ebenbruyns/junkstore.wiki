@@ -78,4 +78,4 @@
 
 ## Fall Guys help:
 Watch the following video to get Fall Guys running.
-[Steam Deck Gaming](https://www.youtube.com/watch?v=u9Z66HMD31Y)https://www.youtube.com/watch?v=u9Z66HMD31Y)ing](https://www.youtube.com/watch?v=u9Z66HMD31Y)
+[Steam Deck Gaming](https://www.youtube.com/watch?v=u9Z66HMD31Y&ab_channel=SteamDeckGaming)
