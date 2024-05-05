@@ -4,16 +4,12 @@ As the project grows, so do the demands. While we've been working hard to add fe
 ## How can I support Junk Store?
 There are many ways you can support Junk-Store:
 
-<details>
-
-<summary>Non-finanacial support:</summary>
+### Non-finanacial support:
  * Simply spread the word; let others know about Junk Store and its potential!
  * Join us on [reddit](https://www.reddit.com/r/JunkStore/) and help build an awsome and helpful community there!
  * Join us on [Discord](https://discord.gg/XMq4pCV4): Share tips, get real-time support, and participate in lively discussions about the latest updates and features!
 
-<details>
-
-<summary>Financial support:</summary>
+### Financial support:</summary>
  * Become a [Patreon](https://www.patreon.com/junkstore/membership)
 : Join our Patreon community and unlock exclusive perks while helping us shape the future of Junk-Store!
  * Buying us a [Ko-fi](https://ko-fi.com/junkstore): Support us on Ko-fi and help fuel our journey to enhance Junk-Store!
