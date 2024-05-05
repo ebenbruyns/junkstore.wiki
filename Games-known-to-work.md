@@ -75,3 +75,7 @@
 
 \*These games require additional tweaking to get working. <br>
 \**These games may have stability issues.
+
+## Fall Guys help:
+Watch the following video to get Fall Guys running.
+[Steam Deck Gaming](aming](https://www.youtube.com/watch?v=u9Z66HMD31Y)https://www.youtube.com/watch?v=u9Z66HMD31Y)ing](https://www.youtube.com/watch?v=u9Z66HMD31Y)
