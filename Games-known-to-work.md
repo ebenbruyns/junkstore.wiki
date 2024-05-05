@@ -11,7 +11,7 @@
 |Atlas Fallen|
 |The Big Con|
 |BioShock Infinite|
-|BioShock Remastered|
+|BioShock Remastered*|
 |Bloons TD 6|
 |Borderlands 3|
 |Call of the Wild: The Angler<sup>TM</sup>|
@@ -80,7 +80,7 @@
 Watch the following video to get Fall Guys running.
 [Steam Deck Gaming](https://www.youtube.com/watch?v=u9Z66HMD31Y&ab_channel=SteamDeckGaming)
 
-### Death Loop help: ***(This fix was found by a Junk Store user and taken from discord.)***
+## Death Loop help: ***(This fix was found by a Junk Store user and taken from discord.)***
 It's extremely slow to load up.
 * Once started, close the VoidEngine error message by pressing steam button
 * Go to VoidEngine
@@ -89,3 +89,6 @@ It's extremely slow to load up.
 * Change visual settings to windowed
 * Change resolution
 * Done
+
+## Bioshock Remastered:
+Turn on Esync and Fsync toggles under Proton config to fix the low-res textures and long saving/loading
