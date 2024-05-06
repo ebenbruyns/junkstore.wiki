@@ -1,14 +1,15 @@
 # Epic Games
+## How do I update the Legendary flatpak?
 <details>
-<summary>How do I update the Legendary flatpak?</summary>
-You need to click on install dependencies again in About>Dependencies
+<summary>You need to click on install dependencies again in About>Dependencies</summary>
 </details>
+## Experiencing login issues? Here's what to do:
 <details>
-<summary>Experiencing login issues? Here's what to do:</summary>
-Occasionally, Legendary encounters problems logging in, especially with alternative login methods like Xbox. To resolve this, switch to desktop mode, open Steam in Big Picture mode, and attempt to log in. Once logged in, remember to switch back to game mode.
+<summary>Occasionally, Legendary encounters problems logging in, especially with alternative login methods like Xbox. To resolve this, switch to desktop mode, open Steam in Big Picture mode, and attempt to log in. Once logged in, remember to switch back to game mode.</summary>
 </details>
+## When I try to login it says: *Unable to complete login* what do I do?
 <details>
-<summary>When I try to login it says: *Unable to complete login* what do I do?</summary>
+<summary>?
 
 ![Epic error ](https://github.com/ebenbruyns/junkstore/assets/167272578/95cace47-9182-456e-a682-45465440184a)
 
@@ -20,7 +21,7 @@ Switch to desktop mode, open konsole and paste this command:
 flatpak run com.github.derrod.legendary auth --disable-webview
 ```
 
-It should open the web browser and you should be able to login. You will get a code that you will need to copy and paste back into konsole and push enter.
+It should open the web browser and you should be able to login. You will get a code that you will need to copy and paste back into konsole and push enter.</summary>
 </details>
 <details>
 <summary>My game works on *Heroic* or *Lutris* but not on Junk-Store.</summary>
