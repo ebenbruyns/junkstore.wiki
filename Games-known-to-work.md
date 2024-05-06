@@ -82,6 +82,9 @@
 Watch the following video to get Fall Guys running.
 [Steam Deck Gaming](https://www.youtube.com/watch?v=u9Z66HMD31Y&ab_channel=SteamDeckGaming)
 
+## Fallout New Vegas:
+Use ProtonGE 9-4 and also click on the registry fix in the sliders menu(this is very important).
+
 ## Death Loop help: ***(This fix was found by a Junk Store user and taken from discord.)***
 It's extremely slow to load up.
 * Once started, close the VoidEngine error message by pressing steam button
