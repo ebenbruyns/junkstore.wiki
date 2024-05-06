@@ -1,5 +1,5 @@
 |EPIC GAMES |
-|---------------|---------------|
+|---------------|
 |20 Minutes Till Dawn|
 |911 Operator|
 |Absolute Drift|
