@@ -9,6 +9,7 @@
 |Astro Duel|
 |The Alto Collection|
 |Atlas Fallen|
+|Axiom Verge|
 |The Big Con|
 |BioShock Infinite|
 |BioShock Remastered*|
@@ -93,8 +94,7 @@ It's extremely slow to load up.
 ## Bioshock Remastered:
 Turn on Esync and Fsync toggles under Proton config to fix the low-res textures and long saving/loading
 
-## Sonic Mania: ***Thanks to someone from Discord for this fix!***
+## Sonic Mania: ***(This fix was found by a Junk Store user and taken from discord.)***
 Use Protontricks app to find the Sonic Mania folder name, then find the .ini file to update. See .ini file screen, shows the folder directory.
 Set windowed mode from Y to N. Also set the Width:1280 & Height:800 screen resolution. Save the Settings.ini and it should boot up full screen. 
 ![sonic mania](https://github.com/ebenbruyns/junkstore/assets/167272578/6f27e451-8d10-4bd5-9745-6a54f2740143)
-
