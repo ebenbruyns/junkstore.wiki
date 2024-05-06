@@ -6,9 +6,14 @@ There are many ways you can support Junk-Store:
 
 ### Non-finanacial support:
  * Simply spread the word; let others know about Junk Store and its potential!
+ * Follow us on [Twitter](https://twitter.com/JunkStore4deck)
  * Join us on [reddit](https://www.reddit.com/r/JunkStore/) and help build an awsome and helpful community there!
  * Join us on [Discord](https://discord.gg/XMq4pCV4): Share tips, get real-time support, and participate in lively discussions about the latest updates and features!
- * Follow us on [Twitter](https://twitter.com/JunkStore4deck)
+ * You can help by adding to the [Junk Store Wiki](https://github.com/ebenbruyns/junkstore/wiki): 
+  * Add to the list of [games that work](https://github.com/ebenbruyns/junkstore/wiki/Games-known-to-work) if you've tested them.
+  * If they requied a bit more than simply installing them you could add that infomation too for others.
+  * Alternatively if you've tested games and they don't work, even with other fixes, then add them to the list of [games that don't work](https://github.com/ebenbruyns/junkstore/wiki/Games-that-don't-work).
+  * You could add to the [troubleshooting](https://github.com/ebenbruyns/junkstore/wiki/Troubleshooting) if you've found a solution to an issue that has come up and doesn't have an answer yet.
 
 ### Financial support:
  * Become a [Patreon](https://www.patreon.com/junkstore/membership): Join our Patreon community and unlock exclusive perks while helping us shape the future of Junk-Store!
