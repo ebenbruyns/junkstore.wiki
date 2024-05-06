@@ -93,7 +93,7 @@ At the moment there is no built in support for languages in Junk Store, however,
 Firstly, try rebooting as this may solve the issue. If not post in the 'plugin-support' forum in discord.
 </details>
 <details>
-<summary>The controller doesn't work for my game?<s/ummary>
+<summary>The controller doesn't work for my game?</summary>
 Firstly, if you haven't already download ProtonGE and try that.
 If that doesn't solve it then you will have to do some research to see if others have found a solution. Unfortunately, if we don't have a game in our library we cannot test to work out tweaks. We don't have the resources nor finances to purchase and test all games for you.
 </details>
