@@ -23,6 +23,7 @@
 |Cursed to Golf|
 |Cyberpunk 2077|
 |Darkest Dungeon<sup>R</sup>|
+|Dead Island 2|
 |Death Loop*|
 |Death Stranding|
 |Demon's Tilt|
