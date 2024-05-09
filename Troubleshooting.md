@@ -92,14 +92,6 @@ flatpak run com.github.derrod.legendary list --force-refresh
 ```
 If this doesn't list the games then it the missing games require a third party, which means they are not supported in Junk Store yet.
 
-## My game wont' download, I'm getting a CRITICAL error...
-If you are getting this error: 
-***CRITICAL: installation cannot proceed, exiting***
-Then you are out of disk space and need to clear some up, or save it to a different location.
-
-## When I launch a game I get sent to a steam page it starts trying to download something, it never gets passed 0%. Any ideas?
-This is a confirmed as a Steam problem, maybe related to the new Proton 9 runtime.  Go to the properties for that game and change to any other Proton version and it should work.
-
 ## When I launch a game I get sent to a steam page it starts trying to download something, it never gets passed 0%. Any ideas?
 This is a confirmed as a Steam problem, maybe related to the new Proton 9 runtime.  Go to the properties for that game and change to any other Proton version and it should work.
 
@@ -112,3 +104,10 @@ Try this:
  * Click the gear button and select Proton config. 
  * Go right to bottom and try changing the frame rate there.
 
+## Trying to install games to my SD card but I keep getting a ***Permissions Error***?
+You might be getting this error for a couple of reasons:
+
+1) Is your SD card formatted in a non-standard way? If so this will be the isssue.
+2) If you installed a dependencies last week, you might need to do it again as we put out a patch for Legendary flatpak.
+
+Try the above, if you are still having issues jump into the discord server and post in the epic-support forum and we will troubleshoot further.
