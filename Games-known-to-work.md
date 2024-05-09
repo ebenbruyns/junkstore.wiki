@@ -29,6 +29,7 @@
 |Demon's Tilt|
 |Doki Doki Literature Club Plus!|
 |Doom 64 |
+|Elite Dangerous|
 |Fall Guys*|
 |Fallout 2|
 |Fallout 3|
@@ -40,6 +41,7 @@
 |Ghostwire: Tokyo|
 |Guacamelee! Super Turbo championship Edition|
 |Guacamelee 2|
+|Hades|
 |Hell is other demons|
 |Islets|
 |Journey to the Savage Planet|
@@ -48,6 +50,8 @@
 |Marvel's Guardians of the Galaxy|
 |Metro 2033 Redux|
 |Minit|
+|Overcooked 1|
+|Overcooked 2|
 |Prey|
 |Prison Architect|
 |Pumpkin Jack*|
