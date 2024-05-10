@@ -72,7 +72,7 @@ Initially, Junk-Store was developed based on the creator's requirements and need
 
 Moving forward, priority will be placed on suggestions from supporters, although not all features may be feasible to implement due to various constraints.
 
-Supporting the project through platforms like Patreon, Ko-fi, or GitHub can help elevate your feature requests and influence their consideration in future updates. Your support plays a vital role in shaping the direction of the project.
+Supporting the project through platforms like [Patreon](https://www.patreon.com/junkstore/membership), [Ko-fi](https://ko-fi.com/junkstore), or [GitHub](https://github.com/sponsors/ebenbruyns) can help elevate your feature requests and influence their consideration in future updates. Your support plays a vital role in shaping the direction of the project.
 
 ## How can I help with testing?
 To join the testing effort, simply head over to the Testing channel and express your interest in helping out. We appreciate your willingness to contribute!
