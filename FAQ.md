@@ -1,5 +1,5 @@
 ## I've downloaded Junk-Store, how do I receive support on Discord?
-Navigate to the ==SUPPORT== category and choose the appropriate support channel based on your query.
+Navigate to the ==HELP/SUPPORT== category and choose the appropriate support channel based on your query.
 
 For instance, if you need assistance with running a specific game in Epic, head to the ==#epic-support== channel and post your inquiry.
 
@@ -61,6 +61,12 @@ We appreciate your help in identifying and resolving issues! Please submit any b
 Issue submission: https://github.com/ebenbruyns/junkstore/issues/new/choose
 
 Please note: Bug reports are not support tickets. If you need assistance, reach out to us on Discord.
+
+## I want X feature, can you add it?
+You have a few options around getting features added:
+1) We accept pull requests if code it yourself.
+2) If you don't know how to code you can pay someone a bounty to do it.
+3) Or you can support Junk Store via [Patreon](https://www.patreon.com/junkstore/membership), [Ko-fi](https://ko-fi.com/junkstore) or [GitHub](https://github.com/sponsors/ebenbruyns) and we can do it for you.
 
 ## How do I submit a feature request?
 We value your input! Please submit feature requests through our GitHub page, where they can be properly tracked and managed. Feature requests submitted through GitHub receive priority consideration.
