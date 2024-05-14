@@ -109,5 +109,5 @@ Use Protontricks app to find the Sonic Mania folder name, then find the .ini fil
 Set windowed mode from Y to N. Also set the Width:1280 & Height:800 screen resolution. Save the Settings.ini and it should boot up full screen. 
 ![sonic mania](https://github.com/ebenbruyns/junkstore/assets/167272578/6f27e451-8d10-4bd5-9745-6a54f2740143)
 
-## Celests:
+## Celeste:
 You need to use Proton Tricks to fix the colour issue with this game.
