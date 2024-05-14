@@ -16,6 +16,7 @@
 |Bloons TD 6|
 |Borderlands 3|
 |Call of the Wild: The Angler<sup>TM</sup>|
+|Carrion|
 |Cat Quest|
 |Cave Story|
 |Celeste*|
