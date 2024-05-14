@@ -68,6 +68,7 @@
 |The Messenger|
 |The Outerworlds: Spacer's Choice Edition**|
 |Tomb Raider GAME OF THE YEAR EDITION|
+|Tony Hawk's Pro Skater 1+2|
 |Wolfenstein: The New Order|
 |Vampyr|
 
@@ -107,3 +108,6 @@ Turn on Esync and Fsync toggles under Proton config to fix the low-res textures 
 Use Protontricks app to find the Sonic Mania folder name, then find the .ini file to update. See .ini file screen, shows the folder directory.
 Set windowed mode from Y to N. Also set the Width:1280 & Height:800 screen resolution. Save the Settings.ini and it should boot up full screen. 
 ![sonic mania](https://github.com/ebenbruyns/junkstore/assets/167272578/6f27e451-8d10-4bd5-9745-6a54f2740143)
+
+## Celests:
+You need to use Proton Tricks to fix the colour issue with this game.
