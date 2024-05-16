@@ -88,7 +88,7 @@
 Watch the following video to get Fall Guys running.
 [Steam Deck Gaming](https://www.youtube.com/watch?v=u9Z66HMD31Y&ab_channel=SteamDeckGaming)
 
-## Fallout New Vegas:
+## Fallout: New Vegas:
 Use ProtonGE 9-4 and also click on the registry fix in the sliders menu(this is very important).
 
 ## Death Loop help: ***(This fix was found by a Junk Store user and taken from discord.)***
@@ -111,3 +111,7 @@ Set windowed mode from Y to N. Also set the Width:1280 & Height:800 screen resol
 
 ## Celeste:
 You need to use Proton Tricks to fix the colour issue with this game.
+
+## Pumpkin Jack: ***(This fix was found by a member on discord.)***
+
+In desktop mode it tells me I can’t run DX12 and to remove the -dx12 command line argument.  So I tried adding-dx11 to the target line after the executable.  Worked perfectly.
