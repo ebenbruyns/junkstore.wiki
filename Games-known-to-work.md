@@ -4,9 +4,9 @@
 |911 Operator|
 |Absolute Drift|
 |Alba - A Wildlife Adventure|
-|Amnesia|
+|Amnesia Rebirth|
 |Among Us|
-|Astro Duel|
+|Astro Duel 2|
 |The Alto Collection|
 |Atlas Fallen|
 |Axiom Verge|
