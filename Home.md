@@ -12,7 +12,7 @@ Junk-Store is a revolutionary plugin designed to enhance your gaming experience 
 ## Integrations
 - Epic Games Store
 - Example Dosbox extension available as a separate download, this may require you to tweak it.
-- Prototype Gog (not released yet)
+- Gog integration via Ko-fi and Patreon shop or monthly subscription.
 - Your own personal integrations, the sky is the limit.
 
 
