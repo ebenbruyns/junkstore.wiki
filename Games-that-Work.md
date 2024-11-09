@@ -14,3 +14,7 @@ Please follow this link to our wiki for a comprehensive list of games that have 
 If you have any other questions, feel free to reach out to our support team. We're here to help! 
 
 Have a specific question about a game? Feel free to reach out to us on [discord](https://discord.gg/6mRUhR6Teh) or [reddit](https://www.reddit.com/r/JunkStore/), and we'll do our best to provide the assitance you need.
+
+A couple of greate places to check for Steam Deck and Linux compatibility are:
+* [ProtonDB.com](https://www.protondb.com/)
+* [Are We Anti-Cheat[(https://areweanticheatyet.com/?search=&sortOrder=&sortBy=)
