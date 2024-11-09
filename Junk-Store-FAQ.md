@@ -9,7 +9,10 @@ Got questions about our plugin? Find detailed answers and troubleshooting tips i
 ## Epic Games Extension FAQ
 Looking for help with Epic Games? Check out our [Epic FAQ](https://wiki.junkstore.xyz/wiki/Help:FAQ/Epic_FAQ) for solutions and guidance.
 
-### GOG Extension FAQ
+## GOG Extension FAQ
 Having issues with GOG? Visit our [GOG FAQ](https://wiki.junkstore.xyz/wiki/Help:GOG_FAQ) for detailed information and support.
 
-If you have any other questions, feel free to reach out to our support team. We're here to help!
+# Didn't find the answer to your question?
+If you have any other questions, feel free to reach out to our support team. We're here to help! 
+
+Have a specific question or topic you'd like to see covered? Feel free to reach out to us on [discord](https://discord.gg/6mRUhR6Teh) or [reddit](https://www.reddit.com/r/JunkStore/), and we'll do our best to provide the assitance you need.
