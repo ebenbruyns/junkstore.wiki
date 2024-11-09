@@ -8,7 +8,7 @@ Have a specific question or topic you'd like to see covered? Feel free to reach 
 
 Let's embark on this journey together and unlock the endless possibilities of Junk-Store!
 
-### Where you can find the Junk-Store plugin:
+## Where you can find the Junk-Store plugin:
 
 Simply head over to the Decky store and find Junk-Store and click install. Also check out the decky testing store for a sneek peek at up coming releases.
 
