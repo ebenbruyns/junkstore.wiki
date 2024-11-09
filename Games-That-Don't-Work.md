@@ -3,7 +3,7 @@ Welcome to our comprehensive compilation of Epic Games titles that currently do 
 
 A couple of greate places to check for Steam Deck and Linux compatibility are:
 * [ProtonDB.com](https://www.protondb.com/)
-* [Are We Anti-Cheat[(https://areweanticheatyet.com/?search=&sortOrder=&sortBy=)
+* [Are We Anti-Cheat](https://areweanticheatyet.com/?search=&sortOrder=&sortBy=)
 
 ## Epic Games that Don't Work
 Somes games simply don't run on Linux due to incompatibilty issues or lack of support for different types of anticheat. I have listed a few below with links for more information.
