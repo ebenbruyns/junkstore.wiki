@@ -1,4 +1,4 @@
-# Welcome to Junk-Store's Troubleshooting Guide! =
+# Welcome to Junk-Store's Troubleshooting Guide!
 
 Welcome to the Junk-Store Troubleshooting Guide! This page is your go-to resource for resolving common issues. Whether you're facing problems with plugins, Epic Games, or GOG, we have the solutions you need. Simply click on the relevant link below to find detailed troubleshooting steps.
 
