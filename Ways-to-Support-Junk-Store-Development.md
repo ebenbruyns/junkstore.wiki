@@ -1,28 +1,53 @@
-## Why should I support Junk-Store?
-As the project grows, so do the demands. While we've been working hard to add features and fix bugs, it's becoming almost a full-time job. That's where your support comes in! By supporting Junk Store, you're not just backing a project; you're fueling the future of gaming accessibility. If you want to see more features, faster bug fixes, and new storefronts, please consider supporting the project.
+## Community Contributions
 
-## How can I support Junk Store?
-There are many ways you can support Junk-Store:
+Junk Store is community-driven, and we welcome contributions from users who want to help improve the project. Whether you're a developer, tester, writer, or just someone who wants to help others, there's a place for you here.
 
-### Non-finanacial support:
- * Simply spread the word; let others know about Junk Store and its potential!
- * Follow us on [Twitter](https://twitter.com/JunkStore4deck)
- * Join us on [reddit](https://www.reddit.com/r/JunkStore/) and help build an awsome and helpful community there!
- * Join us on [Discord](https://discord.gg/XMq4pCV4): Share tips, get real-time support, and participate in lively discussions about the latest updates and features!
- * If you have web development experience, we could use some help updating and maintaining the Junk Store Website.
- * You can help by adding to the [Junk Store Wiki](https://wiki.junkstore.xyz/wiki/Main_Page): 
-  * Add to the list of [games that work](https://github.com/ebenbruyns/junkstore/wiki/Games-known-to-work) if you've tested them.
-  * If they requied a bit more than simply installing them you could add that infomation too for others.
-  * Alternatively if you've tested games and they don't work, even with other fixes, then add them to the list of [games that don't work](https://github.com/ebenbruyns/junkstore/wiki/Games-that-don't-work).
-  * You could add to the [troubleshooting](https://github.com/ebenbruyns/junkstore/wiki/Troubleshooting) if you've found a solution to an issue that has come up and doesn't have an answer yet.
+---
 
-### Become a developer:
-Play an active role in shaping the future of Junk Store by joining our development team! As a developer, you'll have the opportunity to contribute to codebase enhancements, brainstorm new features, and collaborate with our team to bring innovative ideas to life. Your expertise and dedication will drive the evolution of Junk Store, ensuring it remains a top-notch solution for gamers everywhere.
+## Ways to Contribute
 
-### Become a tester:
-Join our testing team and play a crucial role in refining Junk Store! As a tester, you'll get early access to new features and updates, allowing you to provide valuable feedback and help identify any issues before they reach the wider community. Your contribution directly impacts the quality and stability of Junk Store, making gaming experiences smoother for everyone.
+### Code Contributions
 
-### Financial support:
- * Become a [Patreon](https://www.patreon.com/junkstore/membership): Join our Patreon community and unlock exclusive perks while helping us shape the future of Junk-Store!
- * Buy us a [Ko-fi](https://ko-fi.com/junkstore): Support us on Ko-fi and help fuel our journey to enhance Junk-Store!
- * Sponsoring us on [GitHub](https://github.com/sponsors/ebenbruyns): Your sponsorship helps cover hosting costs, supports ongoing maintenance, and fuels new feature development.
+- **Become a Developer:** Submit pull requests, fix bugs, or build new features on [GitHub](https://github.com/ebenbruyns/junkstore)
+- **Write Extensions:** Create custom storefront integrations using the extensible framework
+- **Improve Documentation:** Help make setup guides clearer and more comprehensive
+
+### Testing & Feedback
+
+- **Test Decky PRs:** Submit test reports to help speed up the review process
+- **Provide Feedback:** Share your thoughts on new updates and features
+- **Report Bugs:** Help identify issues on [GitHub Issues](https://github.com/ebenbruyns/junkstore/issues)
+- **Test Game Compatibility:** Try games and share your results on [Discord](https://discord.gg/Dy7JUNc44A)
+
+### Community Support
+
+- **Help on [Discord](https://discord.gg/Dy7JUNc44A):** Answer questions and help troubleshoot issues
+- **Support on [Reddit](https://www.reddit.com/r/JunkStore/):** Share tips and assist other users
+- **Create Guides:** Write tutorials or tips based on your experience
+
+### User Experience
+
+- **Website Improvements:** Suggest better navigation, clearer wording, or UI improvements
+- **Documentation Feedback:** Help us make instructions easier to follow
+- **Accessibility:** Point out areas where the user experience could be better
+
+### Spread the Word
+
+- **Follow us on [Twitter](https://twitter.com/JunkStore4deck)** - Stay updated and share with others
+- **Follow us on [Bluesky](https://bsky.app/profile/junkstore.bsky.social)** - Join us on the decentralized social network
+- **Follow us on [Mastodon](https://mastodon.social/@JunkStore)** - Connect with us in the fediverse
+- **Join [Reddit](https://www.reddit.com/r/JunkStore/)** - Help build a helpful community
+- **Join [Discord](https://discord.gg/Dy7JUNc44A)** - Share tips, get support, and discuss updates
+- **Tell other Steam Deck users** - Word of mouth is powerful!
+
+---
+
+## Financial Support
+
+For those who want to contribute financially:
+
+- **Sponsor on [GitHub](https://github.com/sponsors/ebenbruyns)** - Helps cover hosting costs and supports ongoing development
+
+---
+
+Every contribution, big or small, helps make Junk Store better for everyone. Thanks for being part of this community!
